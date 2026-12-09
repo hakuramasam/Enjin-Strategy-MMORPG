@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Environment configuration — never commit real secrets
+.env
+.env.local
+.env.*.local

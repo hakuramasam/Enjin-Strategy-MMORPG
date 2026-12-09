@@ -1,0 +1,25 @@
+{
+  "name": "emberveil-shattered-realms",
+  "version": "0.1.0",
+  "description": "Emberveil: Shattered Realms — RPG/MMORPG economy on Enjin MultiTokens (Enjin Mainnet).",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "smoke": "tsx scripts/smoke.ts",
+    "metadata:generate": "tsx scripts/generate-metadata.ts",
+    "setup:collection": "tsx scripts/setup-collection.ts",
+    "setup:currency": "tsx scripts/create-currency.ts",
+    "setup:nfts": "tsx scripts/create-nfts.ts",
+    "verify": "tsx scripts/verify-deployment.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
