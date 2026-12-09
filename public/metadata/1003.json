@@ -1,0 +1,59 @@
+{
+  "name": "Ashen Sovereign",
+  "description": "A star-born hero bound by oath to the fate of the Veil.",
+  "external_url": "https://emberveil.example/items/ashen-sovereign",
+  "keywords": [
+    "character",
+    "ashen",
+    "sovereign",
+    "legendary"
+  ],
+  "fallback_image": "https://emberveil.example/images/ashen-sovereign-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/ashen-sovereign.png",
+      "alt": "Ashen Sovereign artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Legendary",
+      "type": "string"
+    },
+    "class": {
+      "display_name": "Class",
+      "value": "Sovereign",
+      "type": "string"
+    },
+    "faction": {
+      "display_name": "Faction",
+      "value": "Order of the Last Dawn",
+      "type": "string"
+    },
+    "level": {
+      "display_name": "Level",
+      "value": 1,
+      "type": "integer"
+    },
+    "abilities": {
+      "display_name": "Abilities",
+      "value": [
+        "Emberstep",
+        "Ashen Decree",
+        "Glass Ward"
+      ],
+      "type": "string"
+    },
+    "origin": {
+      "display_name": "Origin",
+      "value": "The Shattered Peaks",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

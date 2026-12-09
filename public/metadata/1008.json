@@ -1,0 +1,45 @@
+{
+  "name": "Emberglass Ore",
+  "description": "A rare celestial mineral used in high-tier crafting. Individually identified for provenance tracking.",
+  "external_url": "https://emberveil.example/items/emberglass-ore",
+  "keywords": [
+    "resource",
+    "emberglass",
+    "ore",
+    "uncommon"
+  ],
+  "fallback_image": "https://emberveil.example/images/emberglass-ore-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/emberglass-ore.png",
+      "alt": "Emberglass Ore artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Uncommon",
+      "type": "string"
+    },
+    "material_type": {
+      "display_name": "Material Type",
+      "value": "Emberglass",
+      "type": "string"
+    },
+    "grade": {
+      "display_name": "Grade",
+      "value": "Refined",
+      "type": "string"
+    },
+    "crafting_uses": {
+      "display_name": "Crafting Uses",
+      "value": 3,
+      "type": "integer"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

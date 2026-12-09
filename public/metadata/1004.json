@@ -1,0 +1,47 @@
+{
+  "name": "Veil of Whispering Glass",
+  "description": "A radiant cosmetic mantle woven from emberglass silk.",
+  "external_url": "https://emberveil.example/items/veil-of-whispering-glass",
+  "keywords": [
+    "skin",
+    "veil",
+    "of",
+    "whispering",
+    "glass",
+    "rare"
+  ],
+  "fallback_image": "https://emberveil.example/images/veil-of-whispering-glass-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/veil-of-whispering-glass.png",
+      "alt": "Veil of Whispering Glass artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Rare",
+      "type": "string"
+    },
+    "appearance": {
+      "display_name": "Appearance",
+      "value": "Luminous glass-weave mantle with drifting ember motes",
+      "type": "string"
+    },
+    "cosmetic_slot": {
+      "display_name": "Cosmetic Slot",
+      "value": "back",
+      "type": "string"
+    },
+    "collection": {
+      "display_name": "Collection",
+      "value": "Emberveil First Season",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Emberveil Homestead",
+  "description": "A player-owned plot beneath the Shattered Peaks.",
+  "external_url": "https://emberveil.example/items/emberveil-homestead",
+  "keywords": [
+    "land",
+    "emberveil",
+    "homestead",
+    "rare"
+  ],
+  "fallback_image": "https://emberveil.example/images/emberveil-homestead-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/emberveil-homestead.png",
+      "alt": "Emberveil Homestead artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Rare",
+      "type": "string"
+    },
+    "region": {
+      "display_name": "Region",
+      "value": "Shattered Peaks",
+      "type": "string"
+    },
+    "coordinates": {
+      "display_name": "Coordinates",
+      "value": {
+        "x": -214,
+        "y": 87
+      },
+      "type": "string"
+    },
+    "plot_size": {
+      "display_name": "Plot Size",
+      "value": "medium",
+      "type": "string"
+    },
+    "building_permissions": {
+      "display_name": "Building Permissions",
+      "value": [
+        "house",
+        "forge",
+        "garden"
+      ],
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}
