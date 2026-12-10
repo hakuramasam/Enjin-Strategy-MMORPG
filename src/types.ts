@@ -1,6 +1,7 @@
 export interface AttributeInput {
   key: string;
-  value: unknown;
+  value: string;
+  immutable?: boolean;
 }
 
 export interface TokenMetadataInput {
@@ -13,7 +14,7 @@ export interface CreateTokenParams {
   tokenId: { integer: number };
   initialSupply: string;
   metadata?: TokenMetadataInput;
-  cap?: { type: "COLLAPSING_SUPPLY" | "INFINITE" | "FIXED"; amount?: string };
+  cap?: { type: "COLLAPSING_SUPPLY" | "SUPPLY"; supply?: string };
   attributes?: AttributeInput[];
 }
 
@@ -22,14 +23,9 @@ export interface MintTokenParams {
   amount: string;
 }
 
-export interface MutationResponse {
-  id: number;
-  state: string;
-  encodedData?: string;
-}
-
 export interface TransactionRecord {
-  id: number;
+  /** Platform transaction uuid (V3 CreateTransaction). */
+  uuid: string;
   state: string;
   collectionId?: string;
   tokenId?: string;

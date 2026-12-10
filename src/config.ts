@@ -29,10 +29,13 @@ export interface AppConfig {
   metadataBaseUrl: string;
   envId: string;
   nodeEnv: string;
+  network: "CANARY" | "ENJIN";
+  chain: "MATRIX" | "RELAY";
 }
 
 export function loadConfig(overrides: Partial<AppConfig> = {}): AppConfig {
   const env = process.env;
+  const network = (overrides.network ?? env.ENJIN_NETWORK ?? "CANARY").toUpperCase() as AppConfig["network"];
   return {
     graphqlUrl: overrides.graphqlUrl ?? env.ENJIN_GRAPHQL_URL ?? "https://platform.enjin.io/graphql",
     apiToken: required("ENJIN_API_TOKEN", overrides.apiToken ?? env.ENJIN_API_TOKEN),
@@ -44,5 +47,7 @@ export function loadConfig(overrides: Partial<AppConfig> = {}): AppConfig {
     metadataBaseUrl: (overrides.metadataBaseUrl ?? env.ENJIN_METADATA_BASE_URL ?? "https://emberveil.example/metadata").replace(/\/$/, ""),
     envId: overrides.envId ?? env.EMBERVEIL_ENV_ID ?? "dev",
     nodeEnv: overrides.nodeEnv ?? env.NODE_ENV ?? "development",
+    network,
+    chain: (overrides.chain ?? env.ENJIN_CHAIN ?? "MATRIX").toUpperCase() as AppConfig["chain"],
   };
 }

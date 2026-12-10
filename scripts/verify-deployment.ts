@@ -1,4 +1,4 @@
-import { loadConfig } from "../src/config.js";
+import { loadConfig, CATALOGUE } from "../src/config.js";
 import { EnjinClient } from "../src/enjin/client.js";
 import { EnjinOperations, assertSs58Address } from "../src/enjin/operations.js";
 
@@ -6,18 +6,21 @@ import { EnjinOperations, assertSs58Address } from "../src/enjin/operations.js";
  * Milestone verification: confirm the collection, EMBR treasury balance and
  * all eight NFTs exist on-chain.
  *
- * Usage: ENJIN_API_TOKEN=... ENJIN_COLLECTION_ID=... npx tsx scripts/verify-deployment.ts
+ * Usage: ENJIN_API_TOKEN=... ENJIN_COLLECTION_ID=... ENJIN_TREASURY_ADDRESS=... npx tsx scripts/verify-deployment.ts
  */
 async function main() {
   const config = loadConfig();
   assertSs58Address(config.treasuryAddress, "ENJIN_TREASURY_ADDRESS");
   const client = new EnjinClient(config.graphqlUrl, config.apiToken);
-  const ops = new EnjinOperations(client);
+  const ops = new EnjinOperations(client, config.network, config.chain);
 
-  const { CATALOGUE } = await import("../src/config.js");
+  const collection = await ops.findCollectionByOwnerAndName(config.treasuryAddress, CATALOGUE.game.name);
+  console.log(
+    `Collection "${CATALOGUE.game.name}": ${collection ? `EXISTS (id ${collection.collectionId})` : "MISSING"}`,
+  );
 
-  const balances = await ops.walletBalances(config.treasuryAddress, config.collectionId);
-  const embr = balances.find((b) => b.tokenId === String(CATALOGUE.currency.tokenId));
+  const balances = await ops.accountBalances(config.treasuryAddress);
+  const embr = balances.find((b) => b.collectionId === config.collectionId && b.tokenId === String(CATALOGUE.currency.tokenId));
   console.log(
     `EMBR treasury balance: ${embr ? embr.amount : "0"} (expected ${CATALOGUE.currency.initialSupply})`,
   );
@@ -35,7 +38,7 @@ async function main() {
   }
 
   const missing = results.filter((r) => !r.exists);
-  const ok = embr?.amount === CATALOGUE.currency.initialSupply && missing.length === 0;
+  const ok = collection != null && embr?.amount === CATALOGUE.currency.initialSupply && missing.length === 0;
   console.log(ok ? "\nMilestone checks PASSED." : "\nMilestone checks FAILED — see lines above.");
   if (!ok) process.exitCode = 1;
 }

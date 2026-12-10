@@ -42,30 +42,30 @@ export class EnjinIntegrationAgent {
     collectionId: string,
     recipient: string,
     params: Parameters<EnjinOperations["createToken"]>[2],
-  ): Promise<{ txId: number; state: string }> {
-    if (!(await this.approval.approve("CreateToken", { collectionId, params }))) {
-      throw new Error("CreateToken rejected: no authorized approval for a production transaction.");
+  ): Promise<{ uuid: string; state: string }> {
+    if (!(await this.approval.approve("CreateTransaction:createToken", { collectionId, params }))) {
+      throw new Error("CreateTransaction rejected: no authorized approval for a production transaction.");
     }
-    const tx = await this.ops.createToken(collectionId, recipient, params);
+    const tx = await this.ops.createToken(recipient, collectionId, params);
     this.tracker.track({
-      id: tx.id,
+      uuid: tx.uuid,
       state: tx.state,
       collectionId,
       kind: "CreateToken",
       submittedAt: new Date().toISOString(),
       idempotencyKey: `create:${collectionId}:${params.tokenId.integer}`,
     });
-    return { txId: tx.id, state: tx.state };
+    return { uuid: tx.uuid, state: tx.state };
   }
 
   /** Never report success before finalization. */
-  async statusOf(txId: number): Promise<string> {
-    const tx = await this.ops.getTransaction(txId);
+  async statusOf(uuid: string): Promise<string> {
+    const tx = await this.ops.getTransaction(uuid);
     const state = classifyState(tx?.state);
     if (state !== "FINALIZED") {
-      return `Transaction ${txId} is ${state} — not yet finalized; do not treat it as committed.`;
+      return `Transaction ${uuid} is ${state} — not yet finalized; do not treat it as committed.`;
     }
-    return `Transaction ${txId} is FINALIZED.`;
+    return `Transaction ${uuid} is FINALIZED.`;
   }
 }
 
@@ -153,8 +153,8 @@ export class MarketplaceAgent {
     return this.ops.tokenExists(this.collectionId, tokenId);
   }
 
-  async walletBalances(wallet: string): Promise<{ tokenId: string; amount: string }[]> {
-    return this.ops.walletBalances(wallet, this.collectionId);
+  async accountBalances(wallet: string): Promise<{ collectionId: string; tokenId: string; amount: string }[]> {
+    return this.ops.accountBalances(wallet);
   }
 
   /** Hard restriction: never sign with client credentials. */
