@@ -1,0 +1,48 @@
+{
+  "name": "Glasswing Slyvern",
+  "description": "A loyal slyvern companion with a flame-touched, glass-feathered spirit.",
+  "external_url": "https://emberveil.example/items/glasswing-slyvern",
+  "keywords": [
+    "pet",
+    "glasswing",
+    "slyvern",
+    "epic"
+  ],
+  "fallback_image": "https://emberveil.example/images/glasswing-slyvern-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/glasswing-slyvern.png",
+      "alt": "Glasswing Slyvern artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Epic",
+      "type": "string"
+    },
+    "species": {
+      "display_name": "Species",
+      "value": "Slyvern",
+      "type": "string"
+    },
+    "abilities": {
+      "display_name": "Abilities",
+      "value": [
+        "Emberburst",
+        "Glint Howl"
+      ],
+      "type": "string"
+    },
+    "evolution_stage": {
+      "display_name": "Evolution Stage",
+      "value": 1,
+      "type": "integer"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

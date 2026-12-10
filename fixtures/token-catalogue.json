@@ -1,0 +1,143 @@
+{
+  "game": {
+    "name": "Emberveil: Shattered Realms",
+    "type": "RPG / MMORPG",
+    "blockchain": "Enjin Mainnet",
+    "graphqlEndpoint": "https://platform.enjin.io/graphql"
+  },
+  "currency": {
+    "tokenId": 1,
+    "name": "Emberglass Shards",
+    "symbol": "EMBR",
+    "type": "fungible",
+    "initialSupply": "1000000",
+    "decimalCount": 0,
+    "description": "The primary currency of Emberveil: Shattered Realms. Earned through quests, dungeons, boss encounters, seasonal events and achievements; spent on crafting, upgrades, repairs, land development, the marketplace and event entry."
+  },
+  "nfts": [
+    {
+      "tokenId": 1001,
+      "name": "Emberfang Greatsword",
+      "category": "weapon",
+      "rarity": "legendary",
+      "description": "A legendary greatsword quenched in emberglass, forged to cleave the charred husks of the Veilborn.",
+      "metadata": {
+        "attributes": {
+          "damage": 850,
+          "attack_speed": 0.8,
+          "element": "Fire",
+          "required_level": 50,
+          "special_ability": "Emberfang's Wrath"
+        }
+      }
+    },
+    {
+      "tokenId": 1002,
+      "name": "Cinderplate Aegis",
+      "category": "armour",
+      "rarity": "epic",
+      "description": "Scale-forged armour worn by the guardians of the Ember Citadel.",
+      "metadata": {
+        "attributes": {
+          "defence": 620,
+          "resistance": 410,
+          "required_level": 45,
+          "set_bonus": "Ember Citadel Set (3 pieces)"
+        }
+      }
+    },
+    {
+      "tokenId": 1003,
+      "name": "Ashen Sovereign",
+      "category": "character",
+      "rarity": "legendary",
+      "description": "A star-born hero bound by oath to the fate of the Veil.",
+      "metadata": {
+        "attributes": {
+          "class": "Sovereign",
+          "faction": "Order of the Last Dawn",
+          "level": 1,
+          "abilities": ["Emberstep", "Ashen Decree", "Glass Ward"],
+          "origin": "The Shattered Peaks"
+        }
+      }
+    },
+    {
+      "tokenId": 1004,
+      "name": "Veil of Whispering Glass",
+      "category": "skin",
+      "rarity": "rare",
+      "description": "A radiant cosmetic mantle woven from emberglass silk.",
+      "metadata": {
+        "attributes": {
+          "appearance": "Luminous glass-weave mantle with drifting ember motes",
+          "cosmetic_slot": "back",
+          "collection": "Emberveil First Season"
+        }
+      }
+    },
+    {
+      "tokenId": 1005,
+      "name": "Glasswing Slyvern",
+      "category": "pet",
+      "rarity": "epic",
+      "description": "A loyal slyvern companion with a flame-touched, glass-feathered spirit.",
+      "metadata": {
+        "attributes": {
+          "species": "Slyvern",
+          "abilities": ["Emberburst", "Glint Howl"],
+          "evolution_stage": 1
+        }
+      }
+    },
+    {
+      "tokenId": 1006,
+      "name": "Emberveil Homestead",
+      "category": "land",
+      "rarity": "rare",
+      "description": "A player-owned plot beneath the Shattered Peaks.",
+      "metadata": {
+        "attributes": {
+          "region": "Shattered Peaks",
+          "coordinates": { "x": -214, "y": 87 },
+          "plot_size": "medium",
+          "building_permissions": ["house", "forge", "garden"]
+        }
+      }
+    },
+    {
+      "tokenId": 1007,
+      "name": "Crown of the Last Ember",
+      "category": "collectible",
+      "rarity": "mythic",
+      "description": "A ceremonial relic from the founding age of the Veil.",
+      "metadata": {
+        "attributes": {
+          "event": "Founding Age Commemoration",
+          "season": 1,
+          "edition": "First",
+          "achievement": "Veilwalker"
+        }
+      }
+    },
+    {
+      "tokenId": 1008,
+      "name": "Emberglass Ore",
+      "category": "resource",
+      "rarity": "uncommon",
+      "description": "A rare celestial mineral used in high-tier crafting. Individually identified for provenance tracking.",
+      "metadata": {
+        "attributes": {
+          "material_type": "Emberglass",
+          "grade": "Refined",
+          "crafting_uses": 3
+        }
+      }
+    }
+  ],
+  "notes": [
+    "Token IDs 1 and 1001-1008 are initial development fixtures. Verify each ID is unused in the target collection before creating it.",
+    "Emberglass Ore is a unique NFT for provenance. Common stackable crafting materials should be fungible tokens instead.",
+    "The initial EMBR supply is a starting configuration, not a final economic balance."
+  ]
+}

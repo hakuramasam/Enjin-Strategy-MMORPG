@@ -1,0 +1,55 @@
+{
+  "name": "Emberfang Greatsword",
+  "description": "A legendary greatsword quenched in emberglass, forged to cleave the charred husks of the Veilborn.",
+  "external_url": "https://emberveil.example/items/emberfang-greatsword",
+  "keywords": [
+    "weapon",
+    "emberfang",
+    "greatsword",
+    "legendary"
+  ],
+  "fallback_image": "https://emberveil.example/images/emberfang-greatsword-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/emberfang-greatsword.png",
+      "alt": "Emberfang Greatsword artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Legendary",
+      "type": "string"
+    },
+    "damage": {
+      "display_name": "Damage",
+      "value": 850,
+      "type": "integer"
+    },
+    "attack_speed": {
+      "display_name": "Attack Speed",
+      "value": 0.8,
+      "type": "number"
+    },
+    "element": {
+      "display_name": "Element",
+      "value": "Fire",
+      "type": "string"
+    },
+    "required_level": {
+      "display_name": "Required Level",
+      "value": 50,
+      "type": "integer"
+    },
+    "special_ability": {
+      "display_name": "Special Ability",
+      "value": "Emberfang's Wrath",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

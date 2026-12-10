@@ -1,0 +1,34 @@
+{
+  "name": "Emberglass Shards",
+  "description": "The primary currency of Emberveil: Shattered Realms. Earned through quests, dungeons, boss encounters, seasonal events and achievements; spent on crafting, upgrades, repairs, land development, the marketplace and event entry.",
+  "external_url": "https://emberveil.example/items/embr",
+  "keywords": [
+    "currency",
+    "embr",
+    "emberveil"
+  ],
+  "fallback_image": "https://emberveil.example/images/embr-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/embr.png",
+      "alt": "Emberglass Shards artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "symbol": {
+      "display_name": "Symbol",
+      "value": "EMBR",
+      "type": "string"
+    },
+    "type": {
+      "display_name": "Type",
+      "value": "currency",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

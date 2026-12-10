@@ -1,0 +1,50 @@
+{
+  "name": "Cinderplate Aegis",
+  "description": "Scale-forged armour worn by the guardians of the Ember Citadel.",
+  "external_url": "https://emberveil.example/items/cinderplate-aegis",
+  "keywords": [
+    "armour",
+    "cinderplate",
+    "aegis",
+    "epic"
+  ],
+  "fallback_image": "https://emberveil.example/images/cinderplate-aegis-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/cinderplate-aegis.png",
+      "alt": "Cinderplate Aegis artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Epic",
+      "type": "string"
+    },
+    "defence": {
+      "display_name": "Defence",
+      "value": 620,
+      "type": "integer"
+    },
+    "resistance": {
+      "display_name": "Resistance",
+      "value": 410,
+      "type": "integer"
+    },
+    "required_level": {
+      "display_name": "Required Level",
+      "value": 45,
+      "type": "integer"
+    },
+    "set_bonus": {
+      "display_name": "Set Bonus",
+      "value": "Ember Citadel Set (3 pieces)",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}

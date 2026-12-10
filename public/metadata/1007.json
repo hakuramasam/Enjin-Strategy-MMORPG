@@ -1,0 +1,53 @@
+{
+  "name": "Crown of the Last Ember",
+  "description": "A ceremonial relic from the founding age of the Veil.",
+  "external_url": "https://emberveil.example/items/crown-of-the-last-ember",
+  "keywords": [
+    "collectible",
+    "crown",
+    "of",
+    "the",
+    "last",
+    "ember",
+    "mythic"
+  ],
+  "fallback_image": "https://emberveil.example/images/crown-of-the-last-ember-fallback.png",
+  "media": [
+    {
+      "uri": "https://emberveil.example/images/crown-of-the-last-ember.png",
+      "alt": "Crown of the Last Ember artwork",
+      "type": "image/png"
+    }
+  ],
+  "attributes": {
+    "rarity": {
+      "display_name": "Rarity",
+      "value": "Mythic",
+      "type": "string"
+    },
+    "event": {
+      "display_name": "Event",
+      "value": "Founding Age Commemoration",
+      "type": "string"
+    },
+    "season": {
+      "display_name": "Season",
+      "value": 1,
+      "type": "integer"
+    },
+    "edition": {
+      "display_name": "Edition",
+      "value": "First",
+      "type": "string"
+    },
+    "achievement": {
+      "display_name": "Achievement",
+      "value": "Veilwalker",
+      "type": "string"
+    }
+  },
+  "meta": {
+    "version": "1.0",
+    "language": "en"
+  }
+}
