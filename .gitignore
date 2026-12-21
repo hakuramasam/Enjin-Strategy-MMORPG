@@ -12,3 +12,4 @@ coverage/
 artifacts/
 # Deployment records (contain contract addresses; keep out of history until verified)
 deployments/
+/privy/

@@ -51,6 +51,15 @@ Required environment values (server-side only, never client-side):
 | --- | --- | --- |
 | 1 | Fund the deployer wallet with ETH on Base | Ready to sign transactions |
 | 2 | `npm run deploy` | Both contracts deployed; caps configured; record in `deployments/` |
+
+**Zero-raw-keys alternative (Privy):** if you use a Privy agent wallet
+([agents.privy.io](https://agents.privy.io)), no private key is ever handled by
+this repository — set `TREASURY_ADDRESS` to your Privy wallet, run
+`npm run deploy:privy` to generate `privy/deploy-emberveil.sh` + payload files,
+then execute the script on **your machine** (where the Privy session lives).
+It requests one `eth_sendTransaction` approval per step (18 total: 2 deploys,
+8 cap configs, 8 initial mints) and extracts the deployed addresses from
+public-RPC receipts into `deployments/`.
 | 3 | `npm run metadata:generate` + publish `public/metadata/` | Metadata resolvable at `METADATA_BASE_URL` |
 | 4 | `npm run setup:nfts` | Initial item supplies minted to the treasury (idempotent) |
 | 5 | `npm run verify` | Milestone checks against the live contracts |

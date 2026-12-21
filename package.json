@@ -15,7 +15,8 @@
     "setup:nfts": "tsx scripts/setup-nfts.ts",
     "metadata:generate": "tsx scripts/generate-metadata.ts",
     "verify": "tsx scripts/verify-deployment.ts",
-    "smoke": "tsx scripts/smoke.ts"
+    "smoke": "tsx scripts/smoke.ts",
+    "deploy:privy": "tsx scripts/deploy-privy.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
