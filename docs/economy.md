@@ -48,12 +48,12 @@ operator approval.
 
 The backend validates eligibility, inventory, crafting recipes and payment
 before initiating any blockchain operation. Player-facing balances come from
-`InventoryService`; on-chain balances are verified through the Enjin Platform
+`InventoryService`; on-chain balances are verified through on-chain RPC reads
 for ownership-sensitive operations.
 
 ## Asset identifiers
 
-Assets use the `collectionId-tokenId` format, e.g. `2001-1001`. The mapping
-between player account ID, wallet address, collection ID, token ID, token
+Assets use the `contractAddress-tokenId` format, e.g. `<itemsContract>-1001`. The mapping
+between player account ID, wallet address, contract address, token ID, token
 balance, metadata URI, transaction ID and transaction status lives in the
 backend database.

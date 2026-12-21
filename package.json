@@ -1,7 +1,7 @@
 {
   "name": "emberveil-shattered-realms",
   "version": "0.1.0",
-  "description": "Emberveil: Shattered Realms — RPG/MMORPG economy on Enjin MultiTokens (Enjin Mainnet).",
+  "description": "Emberveil: Shattered Realms — RPG/MMORPG economy on Base Mainnet (EVM), Robinhood-Chain-expandable.",
   "private": true,
   "type": "module",
   "engines": {
@@ -10,16 +10,22 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "smoke": "tsx scripts/smoke.ts",
+    "compile": "tsx scripts/compile.ts",
+    "deploy": "tsx scripts/deploy.ts",
+    "setup:nfts": "tsx scripts/setup-nfts.ts",
     "metadata:generate": "tsx scripts/generate-metadata.ts",
-    "setup:collection": "tsx scripts/setup-collection.ts",
-    "setup:currency": "tsx scripts/create-currency.ts",
-    "setup:nfts": "tsx scripts/create-nfts.ts",
-    "verify": "tsx scripts/verify-deployment.ts"
+    "verify": "tsx scripts/verify-deployment.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "deploy:privy": "tsx scripts/deploy-privy.ts"
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
     "tsx": "^4.19.0",
-    "typescript": "^5.6.0"
+    "typescript": "^5.6.0",
+    "solc": "0.8.28",
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
   }
 }
