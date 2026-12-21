@@ -8,3 +8,7 @@ coverage/
 .env
 .env.local
 .env.*.local
+# Solidity build outputs (regenerate with: npm run compile)
+artifacts/
+# Deployment records (contain contract addresses; keep out of history until verified)
+deployments/
