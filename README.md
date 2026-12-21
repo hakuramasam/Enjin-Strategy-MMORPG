@@ -10,6 +10,7 @@ agent modules.
 - **Currency:** Emberglass Shards (**EMBR**) — ERC-20 `EmberveilShards`, initial supply `1,000,000`, 0 decimals, treasury-held, hard-capped at 10,000,000
 - **Assets:** ERC-1155 `EmberveilItems` — unique NFTs for weapons, armour, characters, skins, pets, land and collectibles (token IDs `1001`–`1008`), stackable crafting materials supported by the same collection
 - **Expansion:** the same contracts deploy unchanged to **Robinhood Chain** (Arbitrum Orbit L2, EVM) — see [docs/robinhood-chain-expansion.md](docs/robinhood-chain-expansion.md)
+- **Experience layer (planned):** ABX on-chain mini-game objects interoperating with the economy — see [docs/abx-experience-layer.md](docs/abx-experience-layer.md)
 
 ## Repository layout
 
